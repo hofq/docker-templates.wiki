@@ -2,7 +2,7 @@
 
 
 
-`
+```
 server {
         listen 443 ssl http2;
         server_name example.com;
@@ -21,4 +21,4 @@ server {
 
         }
   }
-`
+```
