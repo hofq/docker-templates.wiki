@@ -1,3 +1,3 @@
 Created and maintained by Kippenhof
 
-# Questions? Write Me on Discord: Johannes Walther#0001
+## Questions? Write Me on Discord: Johannes Walther#0001
