@@ -50,7 +50,7 @@ Create an New Path like So:
 //Insert Image Here
 
 
-**Don't click done on the Template yet.**
+**Don't click done on the Template yet.**  
 Open your Files and paste the Config on the Path you entered in **Host Path**.
 
 Here are some Example Configs you can use **(YOU NEED TO RENAME THEM TO policies.json)**:
