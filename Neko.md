@@ -44,5 +44,21 @@ server {
  
 ## Addons
 
+To add Custom Addons or Bookmarks, you first need to Overwrite the Path for the Configuration-File.
+Create an New Path like So:
+
+//Insert Image Here
 
 
+**Don't click done on the Template yet.**
+Open your Files and paste the Config on the Path you entered in **Host Path**.
+
+Here are some Example Configs you can use:
+
+- [Surfshark, Ublock, Dark Reader, 600% Sound and Common Streaming-Services Bookmarks]
+- [Just Ublock and Common Streaming-Services Bookmarks]
+
+Or just paste [The Base File](https://raw.githubusercontent.com/m1k1o/neko/dev/.m1k1o/firefox/policies.json) And Manipulate it to your likeings.
+
+
+# Any Questions? Write Me on Discord: Johannes Walther#0001
