@@ -47,7 +47,7 @@ server {
 To add Custom Addons or Bookmarks, you first need to Overwrite the Path for the Configuration-File.
 Create an New Path like that:
 
-https://raw.githubusercontent.com/Kippenhof/docker-templates/main/pictures/Docs/Neko/Path.PNG
+![https://raw.githubusercontent.com/Kippenhof/docker-templates/main/pictures/Docs/Neko/Path.PNG](Sample Image)
 (You can customize the Name, Description & Host Path to your liking)
 
 [CMD+C][CMD+V] Container Path: `/usr/share/firefox-esr/distribution/policies.json`
@@ -57,7 +57,7 @@ Open your Files and paste the Config on the Path you entered in **Host Path**.
 
 Here are some Example Configs you can use **(YOU NEED TO RENAME THEM TO policies.json)**:
 
-- [Surfshark, Ublock, Dark Reader, 600% Sound and Common Streaming-Services Bookmarks]
+- [Surfshark, Ublock, Dark Reader, 600% Sound and Common Streaming-Services Bookmarks](https://github.com/Kippenhof/docker-templates/blob/main/examples/neko/policies/1.json)
 - [Just Ublock and Common Streaming-Services Bookmarks]
 
 Or just paste [The Base File](https://raw.githubusercontent.com/m1k1o/neko/dev/.m1k1o/firefox/policies.json) And Manipulate it to your likeings.
