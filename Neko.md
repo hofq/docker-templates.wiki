@@ -47,7 +47,7 @@ server {
 To add Custom Addons or Bookmarks, you first need to Overwrite the Path for the Configuration-File.
 Create an New Path like that:
 
-![https://raw.githubusercontent.com/Kippenhof/docker-templates/main/pictures/Docs/Neko/Path.PNG](Sample Image)
+![Example Path image](ttps://raw.githubusercontent.com/Kippenhof/docker-templates/main/pictures/Docs/Neko/Path.PNG)
 (You can customize the Name, Description & Host Path to your liking)
 
 [CMD+C][CMD+V] Container Path: `/usr/share/firefox-esr/distribution/policies.json`
