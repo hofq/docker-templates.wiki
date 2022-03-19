@@ -1,4 +1,3 @@
-# WIP (Ignore me)
 
 If you just want to get it to Work, Read the Customized Description in the Template, and you should be good to go.
 
