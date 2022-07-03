@@ -2,9 +2,9 @@
 If you just want to get it to Work, Read the Customized Description in the Template, and you should be good to go.
 
 Here are the Sections where some "advanced" stuff is documented
-- [Revoerse-Proxy Templates](##Reverse)
-- [Custom Addons or Bookmarks](##Addons)
- 
+- [Revoerse-Proxy Templates](#Reverse)
+- [Custom Addons or Bookmarks](#Addons)
+- [Run with Custom ip (br0)](#Custom-IP)
  
  
 ## Reverse
@@ -62,3 +62,8 @@ Here are some Example Configs you can use **(YOU NEED TO RENAME THEM TO policies
 Or just paste [The Base File](https://github.com/m1k1o/neko/blob/master/.docker/firefox/policies.json) And Manipulate it to your likeings.
 
 
+## Custom IP
+1. Change the Network-Type from "Bridge" to "Custom: br0"
+2. Change the Fixed IP Address and NEKO_NAT1TO1 to The IP of your liking.
+3. Apply your Changes
+4. You can now Access your Neko Instance on <Custom-Neko-IP>:8080 (This Port Can't be Changed, since Port Forwarding is handled differently in br0 Mode)
